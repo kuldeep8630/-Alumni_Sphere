@@ -26,7 +26,7 @@ const HomePage = () => {
     }
   })
 
-  // console.log("Auth user:",authUser);
+  console.log("Auth user:",authUser);
   // console.log("Posts:",posts);
   // console.log("Suggestions:",recomendedUsers);
 

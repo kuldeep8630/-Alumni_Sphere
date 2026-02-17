@@ -31,7 +31,7 @@ export default function App(){
   })
 
   if (isLoading) return null;
-
+  // console.log(authUser);
   return (
     <Layout>
       <Routes>
